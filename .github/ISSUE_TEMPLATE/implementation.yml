@@ -1,0 +1,42 @@
+name: "Implementation task"
+description: "Propose one bounded, testable engineering change."
+title: "[Implementation] "
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and user value
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, constraints and dependencies
+      description: Include permitted and excluded changes plus relevant ADRs.
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: Include positive and negative cases with observable results.
+      placeholder: |
+        - [ ] Required behavior demonstrated
+        - [ ] Relevant failure cases tested
+        - [ ] Evidence linked
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Verification plan
+      description: Commands, environment, security and recovery tests when applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and remaining uncertainty
+      description: Do not disclose sensitive exploit details.
+    validations:
+      required: false

@@ -1,0 +1,38 @@
+name: "Architecture / ADR proposal"
+description: "Frame a consequential design choice for review."
+title: "[Architecture] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Decision question
+      description: Do not present a proposed design as already approved.
+    validations:
+      required: true
+  - type: textarea
+    id: drivers
+    attributes:
+      label: Constraints and decision drivers
+      description: Consider safety, durability, privacy, interoperability and cost.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and tradeoffs
+      description: Include postponement or a simpler option when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Validation and evidence needed
+      description: Experiments, counterexamples, rollback and evidence requirements.
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Related issues, ADRs and public sources
+    validations:
+      required: false
