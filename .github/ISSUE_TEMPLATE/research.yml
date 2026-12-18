@@ -1,0 +1,33 @@
+name: "Research / investigation"
+description: "Resolve a scoped ChatOS design uncertainty with attributable evidence."
+title: "[Research] "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What specific uncertainty or decision will this work address?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and constraints
+      description: Include boundaries, costs, deployment assumptions and excluded topics.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Existing evidence
+      description: Link only publishable references, not private research documents.
+    validations:
+      required: false
+  - type: textarea
+    id: completion
+    attributes:
+      label: Completion criteria
+      description: Comparison, experimental results, remaining uncertainty or decision proposal.
+    validations:
+      required: true

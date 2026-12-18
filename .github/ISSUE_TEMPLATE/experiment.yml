@@ -1,0 +1,37 @@
+name: "Experiment / evaluation"
+description: "Test a specific hypothesis with reproducible evidence."
+title: "[Experiment] "
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis or invariant
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Reproduction setup and baselines
+      description: Record inputs, environment and versions without publishing private fixtures.
+    validations:
+      required: true
+  - type: textarea
+    id: cases
+    attributes:
+      label: Positive, negative and fault cases
+    validations:
+      required: true
+  - type: textarea
+    id: measures
+    attributes:
+      label: Measures and acceptance thresholds
+      description: Include uncertainties, cost and latency if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reporting
+    attributes:
+      label: Result and evidence reporting
+      description: Link outcomes, failures and follow-up design decisions.
+    validations:
+      required: true
